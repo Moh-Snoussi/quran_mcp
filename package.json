@@ -7,12 +7,16 @@
   "scripts": {
     "build": "tsc",
     "start": "node build/index.js",
+    "start:server": "node build/index.js",
+    "start:stdio": "node build/index.js --stdio",
     "dev": "ts-node src/index.ts"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "latest",
     "@qdrant/js-client-rest": "latest",
+    "@types/express": "^5.0.6",
     "dotenv": "latest",
+    "express": "^5.2.1",
     "openai": "latest",
     "zod": "latest"
   },
